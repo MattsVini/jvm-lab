@@ -1,0 +1,5 @@
+dumps/
+logs/
+*.hprof
+*.jfr
+agent/build/
